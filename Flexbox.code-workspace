@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../Skill Heldt/Flexbox"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Javascript"
+	}
+}

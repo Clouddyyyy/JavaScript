@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <p id="cube"    ></p>
+    <p id="cylinder"></p>
+</body>
+    <script>
+  function cubeInside(X, Y, Z){
+        let cubeCalc = X * Y * Z;
+            console.log("cube inside: " + cubeCalc)
+    }
+cubeInside(14, 7, 14)
+
+    function cylinderInside(X, Y){
+        let cylinderCalc = Math.PI * Math.pow(X, 2) * Y;
+            console.log("cylinder inside: " + cylinderCalc);
+    }
+
+cubeInside(14, 7, 14)
+cylinderInside(4, 4)
+
+
+    </script>
+</html>

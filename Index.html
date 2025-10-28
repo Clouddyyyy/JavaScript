@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    console.log("Hello world");
+    function add(getal1A, getal1B){
+        let som = getal1A + getal1B;
+        console.log(som);
+    }
+    add(3, 9);
+
+    
+    function multiply(getal1A, getal1B){
+        let som = getal1A * getal1B;
+        console.log(som);
+    }
+    multiply(3, 9);
+
+    
+    function rollDice(){
+      let dobbelsteen = Math.ceil(Math.random() * 6);
+      return dobbelsteen;
+    }
+
+    let d1 = rollDice();
+    console.log(d1);
+   </script>
+</body>
+</html>
